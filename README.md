@@ -6,7 +6,7 @@ Autokorrektur für den Twitch-Chat. Für Windows, in Chatterino und auf twitch.t
 
 **[ChatKeys herunterladen](https://github.com/Jan7823/chatkeys/releases/latest/download/ChatKeys-win-Setup.exe)** (kostenlos, für Windows 10 und 11 mit 64 Bit)
 
-![ChatKeys schlägt beim Tippen „Weihnachten“ vor](bilder/weihnachten.png)
+![Die Leiste von ChatKeys beim Tippen, nach dem ersten Tab und bei Twitch](bilder/leiste.png)
 
 ## Was es macht
 
@@ -25,8 +25,10 @@ Autokorrektur für den Twitch-Chat. Für Windows, in Chatterino und auf twitch.t
 - **Pings:** Pingt dich jemand, stehen die Namen gleich zum Tabben bereit, bis du geantwortet hast
 - **Alle zurückgrüßen:** Haben dich mehrere angeschrieben, tipp `peepoHey` und ein Leerzeichen. Tab setzt dann alle Namen dahinter
 - **Namen aus dem Chat:** `Alexx` tippen, und die Leiste schlägt passende Leute vor, die gerade schreiben
-- **Lernt mit:** Wörter, die du oft schreibst, stehen weiter vorne
-- **Neue Emotes:** Kommt im Channel ein 7TV-Emote dazu, siehst du es einmal kurz am Chatfeld
+- **Eigene Verbesserungen:** Du legst fest, dass aus `vllt` immer „vielleicht“ wird, sobald du die Leertaste drückst
+- **Lernt mit:** Wörter, die du oft schreibst, stehen weiter vorne. Emotes, die du oft zusammen schreibst, kommen nacheinander: nach `EZ` steht `Clap` bereit
+- **Neue und entfernte Emotes:** Kommt im Channel ein 7TV-Emote dazu oder verschwindet eins, siehst du es einmal kurz am Chatfeld, auch welches Kürzel dann nicht mehr geht
+- **Nur, was du willst:** In der Leiste stehen Emotes, Wörter, Verbesserungen, Kürzel, Namen und Befehle, alles einzeln abschaltbar
 - **Dein Aussehen:** Farbe, Hintergrund, Größe und Platz der Leiste sind frei wählbar, Emotes mit Bild und Name, nur als Bild oder nur als Name
 - **Twitch-Check:** prüft auf Knopfdruck, ob ChatKeys in deinem Chat alles erkennt
 - **Deutsch und Englisch:** wird für jeden Channel erkannt und lässt sich fest einstellen
@@ -43,7 +45,8 @@ Danach findest du ChatKeys im Startmenü. Schließt du das Fenster, läuft es un
 
 | Taste | Was passiert |
 |---|---|
-| Tab | nimmt genau das, was in der Leiste farbig ist. Nochmal Tab nimmt das Nächste |
+| Tab | nimmt genau das, was in der Leiste hinterlegt ist. Nochmal Tab nimmt das Nächste |
+| ← und → | nach dem ersten Tab: in der Leiste hin und her |
 | Leertaste | verbessert das Wort, wenn es falsch ist |
 | Rücktaste | direkt nach einer Verbesserung: macht sie rückgängig |
 | Umschalt + Tab | beim Durchtabben: eins zurück |
@@ -79,7 +82,7 @@ ChatKeys fixes typos and suggests words while you type in Twitch chat, in Chatte
 1. [Download the setup](https://github.com/Jan7823/chatkeys/releases/latest/download/ChatKeys-win-Setup.exe) and run it (Windows 10 and 11, 64-bit). If Windows shows “Windows protected your PC”, click “More info” and “Run anyway”: the setup has no paid signature.
 2. The app starts in English if your Windows is not in German. You can switch the language on the first page when the app starts, or later under “App”.
 
-Tab takes the highlighted suggestion and Tab again the next one, for words and emotes. When your chat box is empty, the bar shows the emote people are writing right now. Emotes you use often come first, and parts of a name work too: `sleep` finds `peepoSleep`. Type `!` and Tab goes through all commands of the channel. Slurs are never suggested. Space fixes a misspelled word, Backspace right after it undoes the fix, and Ctrl + Space takes the word when Tab takes an emote. Ctrl + Shift + Space pauses the app. If several people greeted you, type your greeting and a space, and Tab adds all their names. What you type stays on your PC. No login needed.
+Tab takes the highlighted suggestion and Tab again the next one, for words and emotes. After the first Tab the arrow keys work too. When your chat box is empty, the bar shows the emote people are writing right now. Emotes you use often come first, and parts of a name work too: `sleep` finds `peepoSleep`. Type `!` and Tab goes through all commands of the channel. Slurs are never suggested. Space fixes a misspelled word, Backspace right after it undoes the fix, and Ctrl + Space takes the word when Tab takes an emote. Ctrl + Shift + Space pauses the app. If several people greeted you, type your greeting and a space, and Tab adds all their names. You choose what the bar shows, for example only emotes or only words, and you can add your own corrections. What you type stays on your PC. No login needed.
 
 ## Lizenzen
 
