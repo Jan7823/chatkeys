@@ -13,7 +13,9 @@ Autokorrektur für den Twitch-Chat. Für Windows, in Chatterino und auf twitch.t
 - **Wörter vorschlagen:** `Weihna`, dann Tab: `Weihnachten`
 - **Tippfehler verbessern:** `vieleicht` wird mit der Leertaste zu `vielleicht`
 - **Auf den Satz achten:** `ich warte seid gestern` wird zu `ich warte seit gestern`, dazu das/dass, den/dem, Kommas und mehr
-- **Emotes in Ruhe lassen:** ChatKeys kennt die Emotes vom offenen Channel (7TV, BTTV, FFZ, Twitch). Tab geht bei Emotes wie immer an den Chat
+- **Emotes tabben:** ChatKeys kennt die Emotes vom offenen Channel (7TV, BTTV, FFZ, Twitch). Tab blättert durch die Leiste, und sie bleibt stehen, bis du weiterschreibst. Auf Wunsch tabbt der Chat Emotes wieder selbst
+- **Emote aus dem Chat:** Ist dein Chatfeld leer, zeigt die Leiste das Emote, das gerade geschrieben wird. Tab setzt es ein, abgeschickt wird nichts von allein
+- **Schlimme Wörter gesperrt:** Wörter, für die man auf Twitch gesperrt wird, schlägt ChatKeys nie vor und macht nie aus einem Tippfehler eins daraus
 - **Kürzel:** zum Beispiel `wsn` und Tab für `wideSpeedNod`. Für alle Channels oder nur für einen, einzeln ausschaltbar, und als kurzer Code zum Teilen mit Freunden
 - **Chat-Befehle:** `!` tippen, und die Leiste zeigt die Befehle vom Channel
 - **Schreibstil:** für jeden Channel locker (nur echte Tippfehler) oder ordentlich (auch Kommas und Großschreibung)
@@ -41,7 +43,8 @@ Danach findest du ChatKeys im Startmenü. Schließt du das Fenster, läuft es un
 | Tab | nimmt genau das, was in der Leiste farbig ist. Nochmal Tab nimmt das Nächste |
 | Leertaste | verbessert das Wort, wenn es falsch ist |
 | Rücktaste | direkt nach einer Verbesserung: macht sie rückgängig |
-| Strg + Leertaste | nimmt das Wort, wenn Tab gerade einem Emote gehört |
+| Umschalt + Tab | beim Durchtabben: eins zurück |
+| Strg + Leertaste | nimmt das Wort, wenn Tab gerade ein Emote nimmt |
 | Strg + Umschalt + Leertaste | macht Pause und schaltet wieder an. Die Tasten kannst du unter „Programm“ ändern |
 | Esc | blendet die Leiste aus |
 
@@ -53,7 +56,7 @@ Eine Wellenlinie heißt: Hier stimmt wohl etwas nicht, ChatKeys ist sich aber ni
 - Die Statistik merkt sich nur Zahlen, einzelne verbesserte Wörter und Emotes, auch nur auf deinem PC. Sie lässt sich ausschalten und löschen.
 - Zum Lernen zählt ChatKeys einzelne Wörter, die du schreibst, ohne Sätze und ohne Namen. Auch das bleibt auf deinem PC und lässt sich unter „Meine Wörter“ ausschalten und löschen.
 - ChatKeys schaut nur auf das Chatfeld in Chatterino und auf Twitch.
-- Für Pings, Namen und Chat-Befehle liest ChatKeys den offenen Chat anonym mit, ohne deinen Account. Namen vergisst es beim Beenden.
+- Für Pings, Namen, Chat-Befehle und das aktuelle Emote liest ChatKeys den offenen Chat anonym mit, ohne deinen Account. Namen vergisst es beim Beenden.
 - Aus Chatterino liest es nur deine Highlights und Nutzernamen, keine Zugangsdaten.
 - Für die Chat-Befehle fragt ChatKeys Fossabot, StreamElements und Nightbot nach dem offenen Channel. Dabei wird nur der Name vom Channel übertragen. Das lässt sich unter „Leiste“ ausschalten.
 - Meldest du ein falsch verbessertes Wort, öffnet sich GitHub mit diesem einen Wort. Abgeschickt wird es erst, wenn du dort auf den Knopf drückst.
@@ -73,7 +76,7 @@ ChatKeys fixes typos and suggests words while you type in Twitch chat, in Chatte
 1. [Download the setup](https://github.com/Jan7823/chatkeys/releases/latest/download/ChatKeys-win-Setup.exe) and run it (Windows 10 and 11, 64-bit). If Windows shows “Windows protected your PC”, click “More info” and “Run anyway”: the setup has no paid signature.
 2. The app starts in English if your Windows is not in German. You can switch the language on the first page when the app starts, or later under “App”.
 
-Tab takes the highlighted suggestion, Space fixes a misspelled word, Backspace right after it undoes the fix, and Ctrl + Space takes the word when Tab belongs to an emote. Ctrl + Shift + Space pauses the app. If several people greeted you, type your greeting and a space, and Tab adds all their names. What you type stays on your PC. No login needed.
+Tab takes the highlighted suggestion and Tab again the next one, for words and emotes. When your chat box is empty, the bar shows the emote people are writing right now. Slurs are never suggested. Space fixes a misspelled word, Backspace right after it undoes the fix, and Ctrl + Space takes the word when Tab takes an emote. Ctrl + Shift + Space pauses the app. If several people greeted you, type your greeting and a space, and Tab adds all their names. What you type stays on your PC. No login needed.
 
 ## Lizenzen
 
