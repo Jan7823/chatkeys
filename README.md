@@ -2,6 +2,8 @@
 
 Autokorrektur für den Twitch-Chat. Für Windows, in Chatterino und auf twitch.tv im Browser.
 
+*English: autocorrect and word suggestions for Twitch chat, in Chatterino and in your browser. The app is available in English and German, [see below](#english).*
+
 **[ChatKeys herunterladen](https://github.com/Jan7823/chatkeys/releases/latest/download/ChatKeys-win-Setup.exe)** (kostenlos, für Windows 10 und 11 mit 64 Bit)
 
 ![ChatKeys schlägt beim Tippen „Weihnachten“ vor](bilder/weihnachten.png)
@@ -12,7 +14,10 @@ Autokorrektur für den Twitch-Chat. Für Windows, in Chatterino und auf twitch.t
 - **Tippfehler verbessern:** `vieleicht` wird mit der Leertaste zu `vielleicht`
 - **Auf den Satz achten:** `ich warte seid gestern` wird zu `ich warte seit gestern`, dazu das/dass, den/dem, Kommas und mehr
 - **Emotes in Ruhe lassen:** ChatKeys kennt die Emotes vom offenen Channel (7TV, BTTV, FFZ, Twitch). Tab geht bei Emotes wie immer an den Chat
-- **Kürzel:** zum Beispiel `wsn` und Tab für `wideSpeedNod`
+- **Kürzel:** zum Beispiel `wsn` und Tab für `wideSpeedNod`. Für alle Channels oder nur für einen, und als kurzer Code zum Teilen mit Freunden
+- **Chat-Befehle:** `!` tippen, und die Leiste zeigt die Befehle vom Channel
+- **Schreibstil:** für jeden Channel locker (nur echte Tippfehler) oder ordentlich (auch Kommas und Großschreibung)
+- **Statistik:** wie viele Fehler verbessert wurden und welche Emotes du am meisten benutzt, nur auf deinem PC
 - **Pings:** Pingt dich jemand, stehen die Namen gleich zum Tabben bereit
 - **Deutsch und Englisch:** wird für jeden Channel erkannt und lässt sich fest einstellen
 
@@ -38,18 +43,30 @@ Eine Wellenlinie heißt: Hier stimmt wohl etwas nicht, ChatKeys ist sich aber ni
 
 ## Datenschutz
 
-- Was du tippst, bleibt auf deinem PC. Es wird nicht gespeichert und nicht verschickt.
+- Was du tippst, bleibt auf deinem PC und wird nicht verschickt. Deine Nachrichten werden nicht gespeichert.
+- Die Statistik merkt sich nur Zahlen, einzelne verbesserte Wörter und Emotes, auch nur auf deinem PC. Sie lässt sich ausschalten und löschen.
 - ChatKeys schaut nur auf das Chatfeld in Chatterino und auf Twitch.
 - Für die Pings liest ChatKeys den offenen Chat anonym mit, ohne deinen Account.
 - Aus Chatterino liest es nur deine Highlights und Nutzernamen, keine Zugangsdaten.
+- Für die Chat-Befehle fragt ChatKeys Fossabot, StreamElements und Nightbot nach dem offenen Channel. Dabei wird nur der Name vom Channel übertragen. Das lässt sich unter „Leiste“ ausschalten.
+- Meldest du ein falsch verbessertes Wort, öffnet sich GitHub mit diesem einen Wort. Abgeschickt wird es erst, wenn du dort auf den Knopf drückst.
 - Ins Internet gehen sonst nur Fragen nach Emotes (7TV, BetterTTV, FrankerFaceZ, ivr.fi, Twitch) und nach Updates (GitHub).
 - Einstellungen und Sicherungen liegen in `%APPDATA%\ChatKeys`. Fehlerberichte bleiben auf deinem PC, bis du selbst einen meldest.
 
 ## Gut zu wissen
 
-- Im Browser ist es mit Chrome getestet. Edge, Brave, Opera, Vivaldi, Firefox und Zen sind vorgesehen, aber noch nicht getestet.
-- Wird dir ein Wort falsch verbessert? Hol es zweimal mit der Rücktaste zurück, dann merkt ChatKeys es sich.
+- Im Browser ist es mit Chrome, Edge und Firefox getestet, in einem nachgebauten Twitch-Chatfeld. Brave, Opera, Vivaldi und Zen sind vorgesehen, aber noch nicht getestet.
+- Wird dir ein Wort falsch verbessert? Hol es zweimal mit der Rücktaste zurück, dann merkt ChatKeys es sich. Unter „Meine Wörter“ kannst du es auch melden.
 - Etwas geht nicht? [Hier melden](https://github.com/Jan7823/chatkeys/issues/new)
+
+## English
+
+ChatKeys fixes typos and suggests words while you type in Twitch chat, in Chatterino and on twitch.tv in your browser. It knows the 7TV, BTTV, FFZ and Twitch emotes of the open channel and leaves them alone.
+
+1. [Download the setup](https://github.com/Jan7823/chatkeys/releases/latest/download/ChatKeys-win-Setup.exe) and run it (Windows 10 and 11, 64-bit). If Windows shows “Windows protected your PC”, click “More info” and “Run anyway”: the setup has no paid signature.
+2. The app starts in English if your Windows is not in German. You can switch the language on the first page when the app starts, or later under “App”.
+
+Tab takes the highlighted suggestion, Space fixes a misspelled word, Backspace right after it undoes the fix, and Ctrl + Space takes the word when Tab belongs to an emote. What you type stays on your PC. No login needed.
 
 ## Lizenzen
 
