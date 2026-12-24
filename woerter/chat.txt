@@ -1,0 +1,413 @@
+# Chat-Woerter. "wort zahl" = kennen und vorschlagen, nur "wort" = kennen und nie veraendern.
+stream 9000
+streamer 6000
+streamen 3000
+streamt 2500
+gestreamt 1200
+chat 9000
+chatter 1500
+clip 3000
+clips 2000
+emote 2500
+emotes 2500
+twitch 6000
+youtube 5000
+discord 4000
+tiktok 3000
+instagram 3000
+digga 4000
+safe 2500
+cringe 1500
+follow 800
+gesubbt 500
+gebannt 1500
+mod 900
+mods 900
+raid 900
+gameplay 900
+vielleicht 90000
+nich
+nichma
+nix
+ned
+net
+ma
+mal
+hab
+habs
+habn
+hats
+hast
+haste
+hatn
+is
+isses
+ists
+isn
+ists
+gehts
+gibts
+wars
+wirds
+machts
+kommts
+stimmts
+obs
+wies
+ichs
+dus
+ers
+wirs
+kannste
+biste
+willste
+weisste
+weißte
+siehste
+haettste
+hättste
+musste
+solls
+gabs
+nen
+ner
+nem
+nes
+ne
+son
+sone
+sonen
+sowat
+wat
+dat
+dit
+det
+ick
+icke
+mir
+dir
+moin
+moinsen
+servus
+jo
+joa
+jaja
+jup
+jep
+yep
+nope
+ok
+okay
+oke
+okey
+okee
+vllt
+vlt
+viell
+bzw
+usw
+zb
+evtl
+eig
+eigl
+eigtl
+iwie
+iwas
+iwann
+iwo
+iwer
+kp
+ka
+kb
+hdf
+hdl
+hdgdl
+ily
+mfg
+lg
+bb
+bbs
+tschau
+ciao
+cya
+gn
+gm
+gl
+hf
+gg
+ggs
+wp
+gz
+glhf
+afk
+brb
+omg
+omfg
+lol
+lel
+lmao
+lmfao
+rofl
+xd
+xdd
+wtf
+idk
+idc
+imo
+imho
+tbh
+ngl
+fr
+frfr
+istg
+btw
+fyi
+asap
+smh
+nvm
+pls
+plz
+thx
+ty
+np
+yw
+sry
+sorry 9000
+irl
+dm
+dms
+pm
+op
+nerf
+nerfed
+buff
+noob
+nub
+bro
+bruh
+bre
+brudi
+bruder
+diggah
+digger
+diggi
+dicker
+alda
+alta
+alter
+altah
+wallah
+vallah
+wallahi
+habibi
+habib
+yallah
+inshallah
+mashallah
+hamdullah
+haram
+halal
+abi
+amk
+lan
+lak
+lack
+oha
+ohaa
+uff
+wild
+sus
+based
+cringe
+sheesh
+slay
+rizz
+sigma
+skibidi
+gyatt
+ohio
+goat
+goated
+npc
+vibe
+vibes
+vibecoding
+lowkey
+highkey
+bussin
+yeet
+yolo
+swag
+simp
+simps
+boomer
+zoomer
+karen
+chad
+gigachad
+aura
+talahon
+geringverdiener
+smash
+sketchy
+random
+nice
+sick
+insane
+clutch
+carry
+tilt
+tilted
+feeden
+gankt
+ganken
+troll
+trollt
+trollen
+trolling
+zocken
+zockt
+zocke
+gezockt
+gamen
+gamer
+daddeln
+bot
+bots
+ban
+bann
+bannen
+bannt
+timeout
+timeouten
+sub
+subs
+subben
+subbt
+subgifter
+prime
+bits
+giften
+gifted
+gegifted
+raiden
+geraidet
+hosten
+vod
+vods
+dono
+donos
+donation
+react
+reacts
+reaction
+reactions
+sidequest
+sidequests
+speedrun
+lobby
+skin
+skins
+setup
+fps
+ping
+lag
+lags
+laggt
+lagt
+laggy
+buggy
+bugged
+patch
+update
+updates
+download
+login
+overlay
+highlight
+highlights
+montage
+collab
+content
+creator
+influencer
+merch
+insta
+whatsapp
+snap
+snapchat
+spotify
+netflix
+steam
+valo
+valorant
+minecraft
+fortnite
+roblox
+warzone
+gta
+cod
+csgo
+wow
+hearthstone
+elden
+rtx
+gpu
+cpu
+ram
+usb
+claude
+chatgpt
+gemini
+openai
+chatterino
+bttv
+ffz
+seventv
+hugo
+letshugo
+papaplatte
+trymacs
+rewi
+rewinside
+reeze
+rumathra
+castcrafter
+stegi
+gregor
+montana
+monte
+elotrix
+knossi
+sascha
+jannis
+julian
+noah
+dimitri
+niklas
+lukas
+jonas
+finn
+checken 900
+checke 900
+checkt 900
+gecheckt 900
+checkst 700
+chillen 900
+chille 500
+gechillt 700
+liken 400
+geliked
+leaken
+geleakt
+posten 600
+gepostet 500
+followen
+gefollowt
+jz
+jzt
+mein
+sowas
+erstmal
+nochmal
+widdewiddewitt

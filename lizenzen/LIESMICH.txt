@@ -1,0 +1,23 @@
+ChatKeys benutzt freie Wörterlisten und freie Software. Danke an alle, die daran gearbeitet haben!
+
+Wörterlisten (liegen offen im Ordner "Woerter" und lassen sich austauschen)
+  de.dic.gz, de.aff.gz      igerman98 von Björn Jacke, GPL 2 oder 3. Hier unter GPL 3 weitergegeben, unverändert, nur mit gzip gepackt.
+                            Quelle: https://www.j3e.de/ispell/igerman98/ und https://github.com/wooorm/dictionaries
+  en.dic.gz, en.aff.gz      SCOWL/Hunspell-Wörterbuch von Kevin Atkinson, siehe Englisch-Woerterbuch.txt
+  woerter.txt.gz, en-woerter.txt.gz, englisch.txt.gz
+                            aus FrequencyWords von Hermit Dave (OpenSubtitles), CC BY-SA 4.0. Gefiltert und nach Wortart sortiert.
+                            Quelle: https://github.com/hermitdave/FrequencyWords
+  zusatz.txt.gz, mehrdeutig.txt.gz, faelle.txt.gz
+                            aus german-nouns von Gregor Weichbrodt (Wiktionary), CC BY-SA 4.0. Auf Schreibweise, Geschlecht und Fälle gekürzt.
+                            Quelle: https://github.com/gambolputty/german-nouns
+  fest.txt, fest-en.txt, chat.txt   eigene Listen von ChatKeys, CC BY-SA 4.0
+
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+Wie die Listen gemacht werden, steht im Skript "wortlisten/Program.cs" auf https://github.com/Jan7823/chatkeys
+
+Software
+  WeCantSpell.Hunspell      von Aaron Dandy und den Hunspell-Autoren, benutzt unter MPL 2.0, unverändert. https://github.com/aarondandy/WeCantSpell.Hunspell
+  Velopack                  MIT-Lizenz, https://github.com/velopack/velopack
+  .NET                      MIT-Lizenz, (c) .NET Foundation, https://github.com/dotnet/runtime
+
+ChatKeys gehört nicht zu Twitch, Chatterino, 7TV, BetterTTV oder FrankerFaceZ.
