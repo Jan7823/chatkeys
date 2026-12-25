@@ -455,3 +455,700 @@ frl
 jit
 bozo
 simpen
+# Zocken und Netz, gebeugt
+streamsnipen 350
+gestreamsniped 350
+streamsnipe 175
+streamsnipt 175
+streamsnipst 116
+streamsnipte
+streamsnipend
+casten 350
+gecastet 350
+caste 175
+castet 175
+castest 116
+castete
+castend
+lurken 350
+gelurkt 350
+lurke 175
+lurkt 175
+lurkst 116
+lurkte
+lurkend
+laggen 1200
+gelaggt 1200
+lagge 600
+laggst 400
+laggte
+laggend
+aimen 350
+geaimt 350
+aime 175
+aimt 175
+aimst 116
+aimte
+aimend
+cheaten 1200
+gecheatet 1200
+cheate 600
+cheatet 600
+cheatest 400
+cheatete
+cheatend
+looten 1200
+gelootet 1200
+loote 600
+lootet 600
+lootest 400
+lootete
+lootend
+farmen 1200
+gefarmt 1200
+farme 600
+farmt 600
+farmst 400
+farmte
+farmend
+grinden 1200
+gegrindet 1200
+grinde 600
+grindet 600
+grindest 400
+grindete
+grindend
+levelen 350
+gelevelt 350
+levele 175
+levelt 175
+levelst 116
+levelte
+levelend
+nerfen 350
+generft 350
+nerfe 175
+nerft 175
+nerfst 116
+nerfte
+nerfend
+buffen 350
+gebufft 350
+buffe 175
+bufft 175
+buffst 116
+buffte
+buffend
+patchen 350
+gepatcht 350
+patche 175
+patcht 175
+patchst 116
+patchte
+patchend
+updaten 350
+geupdatet 350
+updatet 175
+updatest 116
+updatete
+updatend
+downloaden 350
+gedownloadet 350
+downloade 175
+downloadet 175
+downloadest 116
+downloadte
+downloadend
+glitchen 350
+geglitcht 350
+glitche 175
+glitcht 175
+glitchst 116
+glitchte
+glitchend
+crashen 350
+gecrasht 350
+crashe 175
+crasht 175
+crashst 116
+crashte
+crashend
+queuen 350
+gequeued 350
+queue 175
+queut 175
+queust 116
+queute
+queuend
+matchen 350
+gematcht 350
+matche 175
+matcht 175
+matchst 116
+matchte
+matchend
+spawnen 350
+gespawnt 350
+spawne 175
+spawnt 175
+spawnst 116
+spawnte
+spawnend
+respawnen 350
+respawnt 350
+respawne 175
+respawnst 116
+respawnte
+respawnend
+clutchen 350
+clutche 175
+clutcht 175
+clutchst 116
+clutchte
+clutchend
+carryen 350
+gecarryt 350
+carrye 175
+carryt 175
+carryst 116
+carryte
+carryend
+tilten 350
+getiltet 350
+tilte 175
+tiltet 175
+tiltest 116
+tiltete
+tiltend
+cringen 350
+gecringed 350
+cringt 175
+cringst 116
+cringte
+cringend
+viben 350
+gevibed 350
+vibt 175
+vibst 116
+vibte
+vibend
+gesimpt 350
+simpe 175
+simpt 175
+simpst 116
+simpte
+simpend
+flexen 1200
+geflext 1200
+flexe 600
+flext 600
+flexst 400
+flexte
+flexend
+chillt 600
+chillst 400
+chillte
+chillend
+poste 600
+postet 600
+postest 400
+postete
+postend
+reposten 350
+repostet 350
+reposte 175
+repostest 116
+repostete
+repostend
+like 175
+likt 175
+likst 116
+likte
+likend
+gefollowed 350
+followe 175
+followt 175
+followst 116
+followte
+followend
+getrollt 1200
+trolle 600
+trollst 400
+trollte
+trollend
+gehatet 1200
+hatet 600
+hatest 400
+hatete
+hatend
+leake 600
+leakt 600
+leakst 400
+leakte
+leakend
+getimeoutet 350
+timeoute 175
+timeoutt 175
+timeoutst 116
+timeoutte
+timeoutend
+banen 350
+bane 175
+bant 175
+banst 116
+bante
+banend
+unbanen 350
+ungebannt 350
+unbane 175
+unbant 175
+unbanst 116
+unbante
+unbanend
+modden 350
+gemoddet 350
+modde 175
+moddet 175
+moddest 116
+moddete
+moddend
+spammen 1200
+gespammt 1200
+spamme 600
+spammt 600
+spammst 400
+spammte
+spammend
+dropen 350
+gedroppt 350
+drope 175
+dropt 175
+dropst 116
+dropte
+dropend
+droppen 350
+droppe 175
+droppt 175
+droppst 116
+droppte
+droppend
+gegamed 350
+game 175
+gamt 175
+gamst 116
+gamte
+gamend
+chatten 1200
+gechattet 1200
+chatte 600
+chattet 600
+chattest 400
+chattete
+chattend
+reacten 1200
+gereactet 1200
+reacte 600
+reactest 400
+reactete
+reactend
+hypen 1200
+gehyped 1200
+hype 600
+hypt 600
+hypst 400
+hypte
+hypend
+spoileren 350
+gespoilert 350
+spoilere 175
+spoilert 175
+spoilerst 116
+spoilerte
+spoilerend
+bingen 350
+gebinged 350
+binge 175
+bingt 175
+bingst 116
+bingte
+bingend
+gehostet 350
+hoste 175
+hostet 175
+hostest 116
+hostete
+hostend
+pingen 1200
+gepingt 1200
+pinge 600
+pingt 600
+pingst 400
+pingte
+pingend
+taggen 1200
+getaggt 1200
+tagge 600
+taggt 600
+taggst 400
+taggte
+taggend
+voten 1200
+gevotet 1200
+vote 600
+votet 600
+votest 400
+votete
+votend
+cheeren 350
+gecheert 350
+cheere 175
+cheert 175
+cheerst 116
+cheerte
+cheerend
+rushen 1200
+gerusht 1200
+rushe 600
+rusht 600
+rushst 400
+rushte
+rushend
+campen 1200
+gecampt 1200
+campe 600
+campt 600
+campst 400
+campte
+campend
+snipen 350
+gesniped 350
+snipe 175
+snipt 175
+snipst 116
+snipte
+snipend
+flashen 350
+geflasht 350
+flashe 175
+flasht 175
+flashst 116
+flashte
+flashend
+daten 350
+gedatet 350
+datet 175
+datest 116
+datete
+datend
+ghosten 350
+geghostet 350
+ghoste 175
+ghostet 175
+ghostest 116
+ghostete
+ghostend
+pumpen 350
+gepumpt 350
+pumpe 175
+pumpt 175
+pumpst 116
+pumpte
+pumpend
+zockst 400
+zockte
+zockend
+raide 600
+raidet 600
+raidest 400
+raidete
+raidend
+clippen 1200
+clippe 600
+clippst 400
+clippte
+clippend
+subbe 600
+subbst 400
+subbte
+subbend
+gegiftet 350
+gifte 175
+giftet 175
+giftest 116
+giftete
+giftend
+muten 350
+gemutet 350
+mute 175
+mutet 175
+mutest 116
+mutete
+mutend
+entmuten 350
+entmutet 350
+entmute 175
+entmutest 116
+entmutete
+entmutend
+stalken 350
+gestalkt 350
+stalke 175
+stalkt 175
+stalkst 116
+stalkte
+stalkend
+scammen 350
+gescammt 350
+scamme 175
+scammt 175
+scammst 116
+scammte
+scammend
+hacken 350
+gehackt 350
+hacke 175
+hackt 175
+hackst 116
+hackte
+hackend
+boosten 350
+geboostet 350
+booste 175
+boostet 175
+boostest 116
+boostete
+boostend
+blamen 350
+geblamed 350
+blame 175
+blamt 175
+blamst 116
+blamte
+blamend
+roasten 350
+geroastet 350
+roaste 175
+roastet 175
+roastest 116
+roastete
+roastend
+streame 600
+streamte
+streamend
+duetten 350
+geduettet 350
+duette 175
+duettt 175
+duettst 116
+duettte
+duettend
+onlinen 350
+geonlined 350
+online 175
+onlint 175
+onlinst 116
+onlinte
+onlinend
+skippen 350
+geskippt 350
+skippe 175
+skippt 175
+skippst 116
+skippte
+skippend
+swipen 350
+geswiped 350
+swipe 175
+swipt 175
+swipst 116
+swipte
+swipend
+scrollen 350
+gescrollt 350
+scrolle 175
+scrollt 175
+scrollst 116
+scrollte
+scrollend
+blocken 350
+geblockt 350
+blocke 175
+blockt 175
+blockst 116
+blockte
+blockend
+peaken 350
+gepeakt 350
+peake 175
+peakt 175
+peakst 116
+peakte
+peakend
+slayen 350
+geslayt 350
+slaye 175
+slayt 175
+slayst 116
+slayte
+slayend
+cosplayen 350
+gecosplayt 350
+cosplaye 175
+cosplayt 175
+cosplayst 116
+cosplayte
+cosplayend
+speedrunnen 350
+gespeedrunnt 350
+speedrunne 175
+speedrunnt 175
+speedrunnst 116
+speedrunnte
+speedrunnend
+workouten 350
+geworkoutet 350
+workoute 175
+workoutt 175
+workoutst 116
+workoutte
+workoutend
+joggen 350
+gejoggt 350
+jogge 175
+joggt 175
+joggst 116
+joggte
+joggend
+streamerin 800
+streamerinnen 200
+viral 600
+virale 200
+viralen 150
+viraler
+virales
+toxisch 500
+toxische 150
+toxischen
+toxischer
+gebuggt 500
+buggt 300
+reddit 900
+kart 500
+tach 300
+nerdig 200
+nerdige
+nerdiger
+weeb
+weebs
+ranked 700
+ragequit 200
+tryhard 200
+tryhards
+noobs 300
+headshot 300
+headshots
+speedruns
+bossfight 300
+boss 900
+lootbox
+lootboxen
+bitrate 200
+encoder
+greenscreen 150
+webcam 400
+headset 500
+mikro 900
+playlist 500
+podcast 600
+lurker 300
+ehrenmann 500
+ehrenlos 300
+gönnung 200
+geisteskrank 400
+streamsniper 200
+streamplan 200
+streamtitel 150
+streamstart 100
+chatverlauf 100
+kanalpunkte 300
+watchtime 150
+giveaway 400
+giveaways
+hypetrain 300
+abos 300
+coop
+koop
+wlan 500
+dlc 200
+dlcs
+mrd
+mio
+engl
+bzgl
+ggf
+inkl
+zzgl
+ital
+frz
+lat
+griech
+bsp
+irgendwas 9000
+irgendwie 12000
+irgendwer 3000
+drinne 400
+draußen 5000
+rumsitzen 200
+rumhängen 200
+reinschauen 800
+vorbeischauen 900
+reingucken 300
+einloggen 400
+ausloggen 200
+eingeloggt 400
+ausgeloggt
+hochladen 600
+hochgeladen 700
+runterladen 700
+runtergeladen 600
+aufploppen
+freischalten 400
+freigeschaltet 400
+abspeichern
+screenshot 600
+screenshots 300
+selfies
+werbeblocker 150
+adblocker 150
+speedrunner 200
+respawn 300
+unbannen 200
+cosplayer 150
+keinster 100
+Torsten
+Dario
+Luka
+Denis
+Niels
+Anika
+Jule
+Louisa
+Alisa
+Aleksander
+André
+Artur
+Ahmet
+Mohamed
+Muhammed
+Hakan
+Hasan
+Mathias
+Nikolas
+Carsten
+Frieda
+Maja
+Susi
+Johannsen
+Rolando
+beriet 2000
+einher 2000
