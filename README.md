@@ -6,15 +6,20 @@ Autokorrektur für den Twitch-Chat. Für Windows, in Chatterino und auf twitch.t
 
 **[ChatKeys herunterladen](https://github.com/Jan7823/chatkeys/releases/latest/download/ChatKeys-win-Setup.exe)** (kostenlos, für Windows 10 und 11 mit 64 Bit)
 
+![Ein Vorschlag steht blass im Chatfeld: Weihnachten und vielleicht](bilder/vorschlag.png)
+
+![Die Startseite von ChatKeys in Twitch-Lila](bilder/start.png)
+
 ![Die Leiste von ChatKeys beim Tippen, nach dem ersten Tab und bei Twitch](bilder/leiste.png)
 
 ## Was es macht
 
-- **Wörter vorschlagen:** `Weihna`, dann Tab: `Weihnachten`
+- **Wörter vorschlagen:** Du tippst `Weihna`, und `chten` steht blass dahinter, direkt im Chatfeld. Tab oder → nimmt es
 - **Tippfehler verbessern:** `vieleicht` wird mit der Leertaste zu `vielleicht`, `ekine` zu `keine`
 - **Verrutschte Leertaste:** `ichhabe` wird zu `ich habe`, `da sist` zu `das ist`
 - **Auf den Satz achten:** `ich warte seid gestern` wird zu `ich warte seit gestern`, dazu das/dass, den/dem, Kommas und mehr
 - **Emotes tabben:** ChatKeys kennt die Emotes vom offenen Channel (7TV, BTTV, FFZ, Twitch). Tab blättert durch die Leiste, und sie bleibt stehen, bis du weiterschreibst. Teile vom Namen gehen auch: `sleep` findet `peepoSleep`, `wsn` findet `wideSpeedNod`. Auf Wunsch tabbt der Chat Emotes wieder selbst
+- **Emojis:** `feuer` und Tab wird zu 🔥
 - **Deine Emotes zuerst:** Was du oft schreibst, steht vorne. Ausgeschaltet gilt die normale Reihenfolge nach dem Alphabet
 - **Emote aus dem Chat:** Ist dein Chatfeld leer, zeigt die Leiste das Emote, das gerade geschrieben wird. Tab setzt es ein, abgeschickt wird nichts von allein
 - **Schlimme Wörter gesperrt:** Wörter, für die man auf Twitch gesperrt wird, schlägt ChatKeys nie vor und macht nie aus einem Tippfehler eins daraus. Eigene Wörter kannst du dazu sperren
@@ -29,7 +34,8 @@ Autokorrektur für den Twitch-Chat. Für Windows, in Chatterino und auf twitch.t
 - **Lernt mit:** Wörter, die du oft schreibst, stehen weiter vorne. Emotes, die du oft zusammen schreibst, kommen nacheinander: nach `EZ` steht `Clap` bereit
 - **Neue und entfernte Emotes:** Kommt im Channel ein 7TV-Emote dazu oder verschwindet eins, siehst du es einmal kurz am Chatfeld, auch welches Kürzel dann nicht mehr geht
 - **Nur, was du willst:** In der Leiste stehen Emotes, Wörter, Verbesserungen, Kürzel, Namen und Befehle, alles einzeln abschaltbar
-- **Dein Aussehen:** Farbe, Hintergrund, Größe, Länge und Platz der Leiste sind frei wählbar, Emotes mit Bild und Name, nur als Bild oder nur als Name
+- **Fünf Designs:** Petrol, Twitch-Lila, Schwarz, Glas und Weihnachten
+- **Dein Aussehen:** Die Leiste gibt es auch in Milchglas und klarem Glas. Farbe, Hintergrund, Größe, Länge und Platz der Leiste sind frei wählbar, Emotes mit Bild und Name, nur als Bild oder nur als Name
 - **Twitch-Check:** prüft auf Knopfdruck, ob ChatKeys in deinem Chat alles erkennt
 - **Deutsch und Englisch:** wird für jeden Channel erkannt und lässt sich fest einstellen
 
@@ -39,13 +45,14 @@ Autokorrektur für den Twitch-Chat. Für Windows, in Chatterino und auf twitch.t
 2. Windows zeigt vielleicht „Der Computer wurde durch Windows geschützt“, weil das Setup keine gekaufte Signatur hat. Dann auf „Weitere Informationen“ und „Trotzdem ausführen“ klicken.
 3. ChatKeys fragt kurz nach deinem Twitch-Namen und der Sprache. Ein Login braucht es nicht.
 
-Danach findest du ChatKeys im Startmenü. Schließt du das Fenster, läuft es unten rechts neben der Uhr weiter. Neue Versionen installierst du mit einem Klick in der App. Entfernen geht wie bei jeder App über die Windows-Einstellungen.
+Danach findest du ChatKeys im Startmenü. Schließt du das Fenster, läuft es unten rechts neben der Uhr weiter. Neue Versionen lädt ChatKeys von allein, und beim nächsten Start sind sie drin. Das lässt sich unter „Programm“ ausschalten. Entfernen geht wie bei jeder App über die Windows-Einstellungen.
 
 ## Tasten
 
 | Taste | Was passiert |
 |---|---|
-| Tab | nimmt genau das, was in der Leiste hinterlegt ist. Nochmal Tab nimmt das Nächste |
+| Tab | nimmt genau das, was in der Leiste hinterlegt ist. Nochmal Tab nimmt das Nächste. Ist dort nichts hinterlegt, nimmt Tab das blasse Wort |
+| → | nimmt das blasse Wort im Chatfeld |
 | ← und → | nach dem ersten Tab: in der Leiste hin und her |
 | Leertaste | verbessert das Wort, wenn es falsch ist |
 | Rücktaste | direkt nach einer Verbesserung: macht sie rückgängig |
@@ -72,6 +79,7 @@ Eine Wellenlinie heißt: Hier stimmt wohl etwas nicht, ChatKeys ist sich aber ni
 ## Gut zu wissen
 
 - Im Browser ist es mit Chrome, Edge und Firefox getestet, in einem nachgebauten Twitch-Chatfeld. Brave, Opera, Vivaldi und Zen sind vorgesehen, aber noch nicht getestet.
+- Emojis mit Doppelpunkt, zum Beispiel `:herz`: Chatterino zeigt dabei seine eigene Liste. Soll die von ChatKeys kommen, schalte in Chatterino unter „General“ den Punkt „Enable emote completion by typing :“ aus. Auf twitch.tv bleibt die Liste von Twitch.
 - Wird dir ein Wort falsch verbessert? Hol es zweimal mit der Rücktaste zurück, dann merkt ChatKeys es sich. Unter „Meine Wörter“ kannst du es auch melden.
 - Etwas geht nicht? Starte unter „Programm“ den Twitch-Check, kopier das Ergebnis und [melde es hier](https://github.com/Jan7823/chatkeys/issues/new)
 
@@ -82,7 +90,7 @@ ChatKeys fixes typos and suggests words while you type in Twitch chat, in Chatte
 1. [Download the setup](https://github.com/Jan7823/chatkeys/releases/latest/download/ChatKeys-win-Setup.exe) and run it (Windows 10 and 11, 64-bit). If Windows shows “Windows protected your PC”, click “More info” and “Run anyway”: the setup has no paid signature.
 2. The app starts in English if your Windows is not in German. You can switch the language on the first page when the app starts, or later under “App”.
 
-Tab takes the highlighted suggestion and Tab again the next one, for words and emotes. After the first Tab the arrow keys work too. When your chat box is empty, the bar shows the emote people are writing right now. Emotes you use often come first, and parts of a name work too: `sleep` finds `peepoSleep`. Type `!` and Tab goes through all commands of the channel. Slurs are never suggested. Space fixes a misspelled word, Backspace right after it undoes the fix, and Ctrl + Space takes the word when Tab takes an emote. Ctrl + Shift + Space pauses the app. If several people greeted you, type your greeting and a space, and Tab adds all their names. You choose what the bar shows, for example only emotes or only words, and you can add your own corrections. What you type stays on your PC. No login needed.
+The rest of a word appears in pale letters right in the chat box, and Tab or the right arrow key takes it. Emotes appear in a bar above it. Tab takes the highlighted suggestion and Tab again the next one, for words and emotes. After the first Tab the arrow keys work too. When your chat box is empty, the bar shows the emote people are writing right now. Emotes you use often come first, and parts of a name work too: `sleep` finds `peepoSleep`. Type `!` and Tab goes through all commands of the channel. Slurs are never suggested. Space fixes a misspelled word, Backspace right after it undoes the fix, and Ctrl + Space takes the word when Tab takes an emote. Ctrl + Shift + Space pauses the app. If several people greeted you, type your greeting and a space, and Tab adds all their names. You choose what the bar shows, for example only emotes or only words, and you can add your own corrections. `fire` and Tab gives you 🔥. The app comes in five designs, and updates install themselves the next time it starts. What you type stays on your PC. No login needed.
 
 ## Lizenzen
 
