@@ -18,7 +18,7 @@ Autokorrektur für den Twitch-Chat. Für Windows, in Chatterino und auf twitch.t
 - **Deine Emotes zuerst:** Was du oft schreibst, steht vorne. Ausgeschaltet gilt die normale Reihenfolge nach dem Alphabet
 - **Emote aus dem Chat:** Ist dein Chatfeld leer, zeigt die Leiste das Emote, das gerade geschrieben wird. Tab setzt es ein, abgeschickt wird nichts von allein
 - **Schlimme Wörter gesperrt:** Wörter, für die man auf Twitch gesperrt wird, schlägt ChatKeys nie vor und macht nie aus einem Tippfehler eins daraus. Eigene Wörter kannst du dazu sperren
-- **Kürzel:** zum Beispiel `gn` und Tab für `gute Nacht zusammen`, auch mit mehreren Emotes. Für alle Channels oder nur für einen, einzeln ausschaltbar, und als kurzer Code zum Teilen mit Freunden
+- **Kürzel:** zum Beispiel `gn` und Tab für `gute Nacht zusammen`, auch mit mehreren Emotes. Die Leiste zeigt es so, wie es im Chat aussieht. Für alle Channels oder nur für einen, einzeln ausschaltbar, und als kurzer Code zum Teilen mit Freunden
 - **Befehle:** `!` tippen, und Tab blättert durch alle Befehle vom Channel. In Chatterino geht das auch mit `/`. Auf twitch.tv kommt bei `/` die Liste von Twitch
 - **Schreibstil:** für jeden Channel locker (nur echte Tippfehler) oder ordentlich (auch Kommas und Großschreibung)
 - **Statistik:** wie viele Fehler verbessert wurden und welche Emotes du am meisten benutzt, nur auf deinem PC
@@ -29,7 +29,7 @@ Autokorrektur für den Twitch-Chat. Für Windows, in Chatterino und auf twitch.t
 - **Lernt mit:** Wörter, die du oft schreibst, stehen weiter vorne. Emotes, die du oft zusammen schreibst, kommen nacheinander: nach `EZ` steht `Clap` bereit
 - **Neue und entfernte Emotes:** Kommt im Channel ein 7TV-Emote dazu oder verschwindet eins, siehst du es einmal kurz am Chatfeld, auch welches Kürzel dann nicht mehr geht
 - **Nur, was du willst:** In der Leiste stehen Emotes, Wörter, Verbesserungen, Kürzel, Namen und Befehle, alles einzeln abschaltbar
-- **Dein Aussehen:** Farbe, Hintergrund, Größe und Platz der Leiste sind frei wählbar, Emotes mit Bild und Name, nur als Bild oder nur als Name
+- **Dein Aussehen:** Farbe, Hintergrund, Größe, Länge und Platz der Leiste sind frei wählbar, Emotes mit Bild und Name, nur als Bild oder nur als Name
 - **Twitch-Check:** prüft auf Knopfdruck, ob ChatKeys in deinem Chat alles erkennt
 - **Deutsch und Englisch:** wird für jeden Channel erkannt und lässt sich fest einstellen
 
