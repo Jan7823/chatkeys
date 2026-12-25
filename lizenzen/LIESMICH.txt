@@ -10,6 +10,8 @@ Wörterlisten (liegen offen im Ordner "Woerter" und lassen sich austauschen)
   zusatz.txt.gz, mehrdeutig.txt.gz, faelle.txt.gz
                             aus german-nouns von Gregor Weichbrodt (Wiktionary), CC BY-SA 4.0. Auf Schreibweise, Geschlecht und Fälle gekürzt.
                             Quelle: https://github.com/gambolputty/german-nouns
+  folge.txt.gz              gezählt aus dem Beispieltext UD German GSD (Universal Dependencies), CC BY-SA 4.0. Es stehen nur Zahlen drin, keine Sätze.
+                            Quelle: https://github.com/UniversalDependencies/UD_German-GSD. Auch mehrdeutig.txt.gz benutzt Zahlen daraus.
   fest.txt, fest-en.txt, chat.txt, emojis.txt
                             eigene Listen von ChatKeys, CC BY-SA 4.0. Die englischen Namen vieler Emojis kommen aus der Unicode Character Database,
                             (c) Unicode, Inc., Unicode License v3: https://www.unicode.org/license.txt

@@ -18,6 +18,7 @@ Autokorrektur für den Twitch-Chat. Für Windows, in Chatterino und auf twitch.t
 - **Tippfehler verbessern:** `vieleicht` wird mit der Leertaste zu `vielleicht`, `ekine` zu `keine`
 - **Verrutschte Leertaste:** `ichhabe` wird zu `ich habe`, `da sist` zu `das ist`
 - **Auf den Satz achten:** `ich warte seid gestern` wird zu `ich warte seit gestern`, dazu das/dass, den/dem, Kommas und mehr
+- **Fehler erklären:** Halte die Maus auf ein rot unterstrichenes Wort, dann steht da, warum es falsch ist. Ein Klick verbessert es
 - **Emotes tabben:** ChatKeys kennt die Emotes vom offenen Channel (7TV, BTTV, FFZ, Twitch). Tab blättert durch die Leiste, und sie bleibt stehen, bis du weiterschreibst. Teile vom Namen gehen auch: `sleep` findet `peepoSleep`, `wsn` findet `wideSpeedNod`. Auf Wunsch tabbt der Chat Emotes wieder selbst
 - **Emojis:** `feuer` und Tab wird zu 🔥
 - **Deine Emotes zuerst:** Was du oft schreibst, steht vorne. Ausgeschaltet gilt die normale Reihenfolge nach dem Alphabet

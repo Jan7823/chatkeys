@@ -98,6 +98,31 @@ foreach (var z in File.ReadLines(Path.Combine(roh, "nouns.csv")).Skip(1))
         if (b != 0) faelle[k] = faelle.GetValueOrDefault(k) | b;
     }
 }
+// ---- Welche Art von Wort nach welchem kommt ("ich" -> "-e", "der" -> Nomen), fuer die Reihenfolge der Vorschlaege ----
+// Eine Zeile je Wort davor: Wert fuer alles andere, dann Art:Wert. Art ist =wort bei den 300 haeufigsten, N + letzter Buchstabe bei Nomen, sonst die letzten zwei Buchstaben.
+var beispiele = new List<List<(string wort, string art)>>(); var einer = new List<(string, string)>();
+foreach (var z in new[] { "gsd-train.conllu", "gsd-test.conllu" }.SelectMany(f => File.ReadLines(Path.Combine(roh, f))))
+{
+    if (z.Trim() == "") { if (einer.Count > 0) beispiele.Add(einer); einer = []; continue; } var t = z.Split('\t'); if (t.Length > 3 && t[0].All(char.IsDigit)) einer.Add((t[1], t[3]));
+}
+var haeufigste = beispiele.SelectMany(b => b).Where(x => x.wort.All(char.IsLetter)).GroupBy(x => x.wort.ToLowerInvariant()).OrderByDescending(g => g.Count()).ThenBy(g => g.Key, StringComparer.Ordinal).Take(300).Select(g => g.Key).ToHashSet();
+string Wortart(string w, string art) { var k = w.ToLowerInvariant(); return haeufigste.Contains(k) ? "=" + k : art is "NOUN" or "PROPN" ? "N" + k[^1] : k[^2..]; }
+var einzeln = new Dictionary<string, int>(); var paare = new Dictionary<string, Dictionary<string, int>>();
+foreach (var satz in beispiele)
+{
+    var davor = "^";
+    foreach (var (w, art) in satz)
+    {
+        if (art == "PUNCT") { if (w is "." or "!" or "?" or ":") davor = "^"; continue; }
+        if (w.Length > 3 && w.All(char.IsLetter)) { var k = Wortart(w, art); einzeln[k] = einzeln.GetValueOrDefault(k) + 1; if (!paare.TryGetValue(davor, out var d)) paare[davor] = d = []; d[k] = d.GetValueOrDefault(k) + 1; }
+        davor = w.ToLowerInvariant();
+    }
+}
+double gesamt = einzeln.Values.Sum(); const double glatt = 15; string Kurz(double x) => Math.Clamp(x, -3, 3).ToString("0.0", System.Globalization.CultureInfo.InvariantCulture);
+Schreibe("folge.txt.gz", paare.Where(p => p.Value.Values.Sum() >= 25).OrderBy(p => p.Key, StringComparer.Ordinal).Select(p =>
+{
+    double m = p.Value.Values.Sum() + glatt; return p.Key + "\t" + string.Join(' ', p.Value.Where(x => einzeln[x.Key] >= 20).OrderBy(x => x.Key, StringComparer.Ordinal).Select(x => { double an = einzeln[x.Key] / gesamt; return $"{x.Key}:{Kurz(Math.Log((x.Value + glatt * an) / m / an))}"; }).Prepend(Kurz(Math.Log(glatt / m))));
+}).Prepend("eigen\t" + string.Join(' ', haeufigste.Order(StringComparer.Ordinal))));
 var gebraucht = liste.Where(e => e.art == 'w').Select(e => e.wort.ToLowerInvariant()).ToHashSet(); foreach (var w in "stream streamer chat clip discord server account channel follower sub mod bot".Split(' ')) gebraucht.Add(w);
 foreach (var (w, b) in new[] { ("stream", 1 | 8 | 64), ("chat", 1 | 8 | 64), ("clip", 1 | 8 | 64), ("server", 1 | 8 | 64 | 1024), ("discord", 1 | 8 | 64 | 4 | 32 | 256), ("account", 1 | 8 | 64), ("channel", 1 | 8 | 64), ("streamer", 1 | 8 | 64 | 1024) }) faelle[w] = faelle.GetValueOrDefault(w) | b;
 Schreibe("faelle.txt.gz", faelle.Where(f => gebraucht.Contains(f.Key)).OrderBy(f => f.Key, StringComparer.Ordinal).Select(f => $"{f.Key}\t{f.Value}"));
